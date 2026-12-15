@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "platform": "windows-legacy",
+  "apps": [
+    {
+      "id": "traceform",
+      "name": "Traceform",
+      "version": "2.5.0",
+      "channel": "stable",
+      "file": "Traceform-2.5-Legacy-XP-x86.zip",
+      "sha256": "44ab68fba3b73a822c1c1ba8f2b6f1761a9dd319909fb316cb64c741b82bed6d",
+      "bytes": 793563,
+      "entry": "Traceform/Traceform.exe",
+      "kind": "exe",
+      "requirements": "XP SP3 x86; 32-bit Supermium required",
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.0.0/Traceform-2.5-Legacy-XP-x86.zip"
+    }
+  ]
+}

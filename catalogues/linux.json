@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "platform": "linux",
+  "apps": [
+    {
+      "id": "orbitra-xps",
+      "name": "Orbitra XPS",
+      "version": "1.6",
+      "channel": "stable",
+      "file": "Orbitra-XPS-1.6-Linux.tar.gz",
+      "sha256": "ea9670b57d834e8b80f1dc247c3bab4290689d3c87d5671ce9efb1f0abff72ca",
+      "bytes": 317364,
+      "entry": "Orbitra-XPS-1.6-Linux/orbitra-xps",
+      "kind": "exe",
+      "requirements": "Linux x86-64/ARM64; current desktop browser",
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.0.0/Orbitra-XPS-1.6-Linux.tar.gz"
+    },
+    {
+      "id": "topora",
+      "name": "Topora",
+      "version": "2.0",
+      "channel": "stable",
+      "file": "Topora-2.0-Desktop.zip",
+      "sha256": "d7f5e7a6412dbce0e955c5d86493d8ed9e0c2c293a4e2aaac7838b4cd6cc9b17",
+      "bytes": 74588,
+      "entry": "Topora.py",
+      "kind": "python",
+      "requirements": "Python 3.9+ and current browser; Tk for file dialogs",
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.0.0/Topora-2.0-Desktop.zip"
+    }
+  ]
+}

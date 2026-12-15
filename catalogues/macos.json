@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "platform": "macos",
+  "apps": [
+    {
+      "id": "ellipsa",
+      "name": "Ellipsa",
+      "version": "1.4.0",
+      "channel": "stable",
+      "file": "Ellipsa-1.4.0-macOS.zip",
+      "sha256": "499867b30b936cd45c0afb365f1438212dc05e87098d553e27de1269ec2f383e",
+      "bytes": 1709510,
+      "entry": "Ellipsa.app",
+      "kind": "mac",
+      "requirements": "macOS 13+; Intel or Apple Silicon",
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.0.0/Ellipsa-1.4.0-macOS.zip"
+    },
+    {
+      "id": "orbitra-xps",
+      "name": "Orbitra XPS",
+      "version": "1.6",
+      "channel": "stable",
+      "file": "Orbitra-XPS-1.6-macOS.zip",
+      "sha256": "d34c8b1133f059098d85935cc41457119b6033c7355846cd684a75d128343e57",
+      "bytes": 815047,
+      "entry": "Orbitra-XPS-1.6-macOS/Orbitra XPS.app",
+      "kind": "mac",
+      "requirements": "Intel or Apple Silicon",
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.0.0/Orbitra-XPS-1.6-macOS.zip"
+    },
+    {
+      "id": "semetrica",
+      "name": "SEMetrica",
+      "version": "0.4",
+      "channel": "stable",
+      "file": "SEMetrica-0.4-macOS.zip",
+      "sha256": "66502702afaf57a848ad61e262cd74c00f85b26bb5fdce547c3375072897338d",
+      "bytes": 386758,
+      "entry": "SEMetrica-0.4-macOS/SEMetrica.app",
+      "kind": "mac",
+      "requirements": "macOS desktop package",
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.0.0/SEMetrica-0.4-macOS.zip"
+    },
+    {
+      "id": "topora",
+      "name": "Topora",
+      "version": "2.0",
+      "channel": "stable",
+      "file": "Topora-2.0-macOS.zip",
+      "sha256": "43d582dd769f9266ecf7e0ecd0e3a9eba8a4bd8d9af0ba2faeb75c65c5eec135",
+      "bytes": 206208,
+      "entry": "Topora.app",
+      "kind": "mac",
+      "requirements": "Python 3.9+ for full desktop mode",
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.0.0/Topora-2.0-macOS.zip"
+    }
+  ]
+}
