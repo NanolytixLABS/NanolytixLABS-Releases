@@ -5,15 +5,15 @@
     {
       "id": "orbitra-xps",
       "name": "Orbitra XPS",
-      "version": "1.6",
-      "channel": "stable",
-      "file": "Orbitra-XPS-1.6-Linux.tar.gz",
-      "sha256": "ea9670b57d834e8b80f1dc247c3bab4290689d3c87d5671ce9efb1f0abff72ca",
-      "bytes": 317364,
-      "entry": "Orbitra-XPS-1.6-Linux/orbitra-xps",
+      "version": "1.9",
+      "channel": "rc",
+      "file": "Orbitra-XPS-1.9-Linux.tar.gz",
+      "sha256": "f35e82f06f2b2dea122f637bfb8e87da1721f3601b1707e743b4a443a53e111b",
+      "bytes": 351741,
+      "entry": "Orbitra-XPS-1.9-Linux/orbitra-xps",
       "kind": "exe",
       "requirements": "Linux x86-64/ARM64; current desktop browser",
-      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.0.0/Orbitra-XPS-1.6-Linux.tar.gz"
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.1.0/Orbitra-XPS-1.9-Linux.tar.gz"
     },
     {
       "id": "topora",
