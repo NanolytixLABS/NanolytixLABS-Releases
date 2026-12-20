@@ -94,7 +94,7 @@
       "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.2.0/Traceform-2.5.1-Windows-x64.zip"
     },
     {
-      "id": "colour-studio",
+      "id": "nanooptics-colour",
       "file": "NanoOptics-Colour-Studio-1.1.1-Windows-x64.zip",
       "version": "1.1.1",
       "entry": "NanoOptics-Colour-Studio.exe",
