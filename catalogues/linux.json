@@ -3,30 +3,82 @@
   "platform": "linux",
   "apps": [
     {
+      "id": "ellipsa",
+      "name": "Ellipsa",
+      "version": "1.13.0",
+      "channel": "rc",
+      "file": "Ellipsa-1.13.0-Linux.tar.gz",
+      "sha256": "35267a3b2ad6e5f0dc936bcc73f0507ab1ec0c59169bbf42889fd7f43b7157af",
+      "bytes": 745628,
+      "entry": "Ellipsa-1.13.0-Linux/ellipsa",
+      "kind": "exe",
+      "requirements": "Linux desktop, any architecture, current desktop browser",
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.3.0/Ellipsa-1.13.0-Linux.tar.gz"
+    },
+    {
+      "id": "nanooptics-studio",
+      "name": "NanoOptics Studio",
+      "version": "2.11.5",
+      "channel": "rc",
+      "file": "NanoOptics-Studio-2.11.5-Linux.tar.gz",
+      "sha256": "f16f53b0e3a5bc38281c10eb48cacc02e4593299efc9934d63b15872752f327a",
+      "bytes": 15030044,
+      "entry": "NanoOptics-Studio-2.11.5-Linux/nanooptics-studio",
+      "kind": "exe",
+      "requirements": "Linux desktop, any architecture, current desktop browser",
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.3.0/NanoOptics-Studio-2.11.5-Linux.tar.gz"
+    },
+    {
       "id": "orbitra-xps",
       "name": "Orbitra XPS",
-      "version": "1.9",
+      "version": "1.10",
       "channel": "rc",
-      "file": "Orbitra-XPS-1.9-Linux.tar.gz",
-      "sha256": "f35e82f06f2b2dea122f637bfb8e87da1721f3601b1707e743b4a443a53e111b",
-      "bytes": 351741,
-      "entry": "Orbitra-XPS-1.9-Linux/orbitra-xps",
+      "file": "Orbitra-XPS-1.10-Linux.tar.gz",
+      "sha256": "c4c96e35e4b1fa8ae167667339fc38dd4f18375991eed8732f85fa256d3a3ac5",
+      "bytes": 555213,
+      "entry": "Orbitra-XPS-1.10-Linux/orbitra-xps",
       "kind": "exe",
-      "requirements": "Linux x86-64/ARM64; current desktop browser",
-      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.1.0/Orbitra-XPS-1.9-Linux.tar.gz"
+      "requirements": "Linux desktop, any architecture, current desktop browser",
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.3.0/Orbitra-XPS-1.10-Linux.tar.gz"
+    },
+    {
+      "id": "semetrica",
+      "name": "SEMetrica",
+      "version": "0.5.0",
+      "channel": "rc",
+      "file": "SEMetrica-0.5.0-Linux.tar.gz",
+      "sha256": "be954581dd9bc24524ec15c373480bd76a9fc929330ee920037a23edfbd30f86",
+      "bytes": 123210,
+      "entry": "SEMetrica-0.5.0-Linux/semetrica",
+      "kind": "exe",
+      "requirements": "Linux desktop, any architecture, current desktop browser",
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.3.0/SEMetrica-0.5.0-Linux.tar.gz"
     },
     {
       "id": "topora",
       "name": "Topora",
-      "version": "2.0",
-      "channel": "stable",
-      "file": "Topora-2.0-Desktop.zip",
-      "sha256": "d7f5e7a6412dbce0e955c5d86493d8ed9e0c2c293a4e2aaac7838b4cd6cc9b17",
-      "bytes": 74588,
-      "entry": "Topora.py",
-      "kind": "python",
-      "requirements": "Python 3.9+ and current browser; Tk for file dialogs",
-      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.0.0/Topora-2.0-Desktop.zip"
+      "version": "2.2",
+      "channel": "rc",
+      "file": "Topora-2.2-Linux.tar.gz",
+      "sha256": "fac23c27ca08389bdd2d7e7e29b0d4a5382734db97d2ddbba26e186a6841261a",
+      "bytes": 98803,
+      "entry": "Topora-2.2-Linux/topora",
+      "kind": "exe",
+      "requirements": "Linux desktop, any architecture, current desktop browser. Python 3.9+ with Tk optional for native dialogs",
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.3.0/Topora-2.2-Linux.tar.gz"
+    },
+    {
+      "id": "traceform",
+      "name": "Traceform",
+      "version": "2.5.1",
+      "channel": "rc",
+      "file": "Traceform-2.5.1-Linux.tar.gz",
+      "sha256": "d310648853b92756bc02adbf2dd3a253fb0efa3ead2d66ce2e6f468759c6b0c5",
+      "bytes": 328058,
+      "entry": "Traceform-2.5.1-Linux/traceform",
+      "kind": "exe",
+      "requirements": "Linux desktop, any architecture, current desktop browser",
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.3.0/Traceform-2.5.1-Linux.tar.gz"
     }
   ]
 }
