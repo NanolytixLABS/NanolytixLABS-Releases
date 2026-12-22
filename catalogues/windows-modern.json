@@ -4,107 +4,107 @@
   "apps": [
     {
       "id": "ellipsa",
-      "file": "Ellipsa-1.13.0-Windows-x64.zip",
-      "version": "1.13.0",
+      "file": "Ellipsa-1.13.1-Windows-x64.zip",
+      "version": "1.13.1",
       "entry": "Ellipsa.exe",
       "kind": "exe",
-      "bytes": 710614,
-      "sha256": "d5031f1661c89fbe8255265251dfeb6f2645b8326017f344a498c8d2d484fa9a",
+      "bytes": 734978,
+      "sha256": "730b4dd69b7cdde8d5ff1bf42aa38f740e1a8a9240d9e37812bf2db43f4a0498",
       "name": "Ellipsa",
       "channel": "stable",
       "requirements": "Windows 10/11 x64, Edge or Chrome and .NET Framework 4.8",
-      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.2.0/Ellipsa-1.13.0-Windows-x64.zip"
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.4.0/Ellipsa-1.13.1-Windows-x64.zip"
     },
     {
       "id": "orbitra-xps",
-      "file": "Orbitra-XPS-1.10-Windows-x64.zip",
-      "version": "1.10",
+      "file": "Orbitra-XPS-1.10.1-Windows-x64.zip",
+      "version": "1.10.1",
       "entry": "Orbitra-XPS.exe",
       "kind": "exe",
-      "bytes": 298783,
-      "sha256": "37c84262ffcf59d10a2084738d35446315e72948b1598c33912296edd1d7f7c2",
+      "bytes": 319815,
+      "sha256": "d52a30675b7cd505574276c14aabc7f7c3b30673b137228ac5762c703862216a",
       "name": "Orbitra XPS",
       "channel": "stable",
       "requirements": "Windows 10/11 x64, Edge or Chrome and .NET Framework 4.8",
-      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.2.0/Orbitra-XPS-1.10-Windows-x64.zip"
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.4.0/Orbitra-XPS-1.10.1-Windows-x64.zip"
     },
     {
       "id": "semetrica",
-      "file": "SEMetrica-0.5.0-Windows-x64.zip",
-      "version": "0.5.0",
+      "file": "SEMetrica-0.5.1-Windows-x64.zip",
+      "version": "0.5.1",
       "entry": "SEMetrica.exe",
       "kind": "exe",
-      "bytes": 85392,
-      "sha256": "bd47063484c841ef86286e6a71663e88adabb90b43eeaf907e60fa02aac354c7",
+      "bytes": 102526,
+      "sha256": "b51fdebdbf49be074bc0e3c881083623a890f8b4e000a4cc1a1a787fdc2ce13a",
       "name": "SEMetrica",
       "channel": "stable",
       "requirements": "Windows 10/11 x64, Edge or Chrome and .NET Framework 4.8",
-      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.2.0/SEMetrica-0.5.0-Windows-x64.zip"
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.4.0/SEMetrica-0.5.1-Windows-x64.zip"
     },
     {
       "id": "topora",
-      "file": "Topora-2.2-Windows-x64.zip",
-      "version": "2.2",
+      "file": "Topora-2.2.1-Windows-x64.zip",
+      "version": "2.2.1",
       "entry": "Topora.exe",
       "kind": "exe",
-      "bytes": 75003,
-      "sha256": "e0734e9b2d9fd7337f0cafbea88fb33cd57f6570bd183b1ffde9f69eaff1cc49",
+      "bytes": 94588,
+      "sha256": "fdbfcddf567573f668340e4f2bffd479872c2d43cb0c0e059772f1ca967530af",
       "name": "Topora",
       "channel": "stable",
       "requirements": "Windows 10/11 x64, Edge or Chrome and .NET Framework 4.8",
-      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.2.0/Topora-2.2-Windows-x64.zip"
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.4.0/Topora-2.2.1-Windows-x64.zip"
     },
     {
       "id": "nanooptics-studio",
-      "file": "NanoOptics-Studio-2.11.5-Windows-x64.zip",
-      "version": "2.11.5",
-      "entry": "NanoOptics-Studio-2.11.5.exe",
+      "file": "NanoOptics-Studio-2.11.6-Windows-x64.zip",
+      "version": "2.11.6",
+      "entry": "NanoOptics-Studio-2.11.6.exe",
       "kind": "exe",
-      "bytes": 14684581,
-      "sha256": "99a15d203833411ad0c1abc1de06079608a96d8b5a10c398865581926e53809d",
+      "bytes": 15043329,
+      "sha256": "b0e9b32aceb7b95485a68105f719ff650cd0fad0e4566d9fc715a458eb0f5065",
       "name": "NanoOptics Studio",
       "channel": "stable",
       "requirements": "Windows 10/11 x64, Edge or Chrome",
-      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.2.0/NanoOptics-Studio-2.11.5-Windows-x64.zip"
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.4.0/NanoOptics-Studio-2.11.6-Windows-x64.zip"
     },
     {
       "id": "nanoprofile-studio",
-      "file": "NanoProfile-Studio-2.2.0-Windows-x64.zip",
-      "version": "2.2.0",
+      "file": "NanoProfile-Studio-2.2.1-Windows-x64.zip",
+      "version": "2.2.1",
       "entry": "NanoProfile-Studio.exe",
       "kind": "exe",
-      "bytes": 58008,
-      "sha256": "8c7ef949c3af3b20cdda1a0c4e3830b901d9b279b0f8501547c345cabe3b1f21",
+      "bytes": 69751,
+      "sha256": "4edd9a33a5b84d78a36a9bb42058b5137abacc2381a28e6ec80f1fd925525914",
       "name": "NanoProfile Studio",
       "channel": "stable",
       "requirements": "Windows 10/11 x64, Edge or Chrome and .NET Framework 4.8",
-      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.2.0/NanoProfile-Studio-2.2.0-Windows-x64.zip"
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.4.0/NanoProfile-Studio-2.2.1-Windows-x64.zip"
     },
     {
       "id": "traceform",
-      "file": "Traceform-2.5.1-Windows-x64.zip",
-      "version": "2.5.1",
+      "file": "Traceform-2.5.2-Windows-x64.zip",
+      "version": "2.5.2",
       "entry": "Traceform.exe",
       "kind": "exe",
-      "bytes": 289066,
-      "sha256": "077ff59a4b88baf4533db223d2190c5d50cff7c6448c9bfcdfd35decbee500d2",
+      "bytes": 306049,
+      "sha256": "f70989b918fd0c33c3bc64f3106df45832f63a053d922391e5f8c382c86db636",
       "name": "Traceform",
       "channel": "stable",
       "requirements": "Windows 10/11 x64, Edge or Chrome and .NET Framework 4.8",
-      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.2.0/Traceform-2.5.1-Windows-x64.zip"
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.4.0/Traceform-2.5.2-Windows-x64.zip"
     },
     {
       "id": "nanooptics-colour",
-      "file": "NanoOptics-Colour-Studio-1.1.1-Windows-x64.zip",
-      "version": "1.1.1",
+      "file": "NanoOptics-Colour-Studio-1.1.2-Windows-x64.zip",
+      "version": "1.1.2",
       "entry": "NanoOptics-Colour-Studio.exe",
       "kind": "exe",
-      "bytes": 45249,
-      "sha256": "4bd2187a7c4849509bd9ac0b0e4b373172c6f42d1848f71ff36131318dc85d14",
+      "bytes": 68133,
+      "sha256": "63fce5d7b3bf08e1b9b1bfa07a13959c7b7c6b3e95b8b5c77d7c6faf162bc0d3",
       "name": "NanoOptics Colour Studio",
       "channel": "stable",
       "requirements": "Windows 10/11 x64, Edge or Chrome and .NET Framework 4.8",
-      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.2.0/NanoOptics-Colour-Studio-1.1.1-Windows-x64.zip"
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.4.0/NanoOptics-Colour-Studio-1.1.2-Windows-x64.zip"
     }
   ]
 }
