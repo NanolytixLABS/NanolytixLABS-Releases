@@ -105,6 +105,19 @@
       "channel": "stable",
       "requirements": "Windows 10/11 x64, .NET Framework 4.8 and Microsoft Edge WebView2 Runtime",
       "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.5.0/NanoOptics-Colour-Studio-1.1.3-Windows-x64.zip"
+    },
+    {
+      "id": "lumaview",
+      "file": "LumaView-0.2.0-Windows-x64.zip",
+      "version": "0.2.0",
+      "entry": "LumaView.exe",
+      "kind": "exe",
+      "bytes": 492401,
+      "sha256": "bc0f1185e37ed3c2fa87218a69f82c70c40d4ff5fb94c1a421877c737c68c265",
+      "name": "LumaView",
+      "channel": "stable",
+      "requirements": "Windows 10/11 x64",
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/lumaview-v0.2.0/LumaView-0.2.0-Windows-x64.zip"
     }
   ]
 }
