@@ -57,15 +57,15 @@
     {
       "id": "topora",
       "name": "Topora",
-      "version": "2.2.1",
+      "version": "2.3.0",
       "channel": "rc",
-      "file": "Topora-2.2.1-macOS.zip",
-      "sha256": "d34a0818767881996ae4da3f89e3c1e74843197b882051f8ca82451c6e7e0595",
-      "bytes": 255269,
-      "entry": "Topora-2.2.1-macOS/Topora.app",
+      "file": "Topora-2.3.0-macOS.zip",
+      "sha256": "3c511a9cbbfd3c6a4b40be7d6b77f627da09b1d3b951af2b062b8b45efe623bb",
+      "bytes": 420602,
+      "entry": "Topora-2.3.0-macOS/Topora.app",
       "kind": "mac",
       "requirements": "macOS 11+, Intel or Apple silicon, current desktop browser. Python 3.9+ with Tk optional for native dialogs",
-      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.4.0/Topora-2.2.1-macOS.zip"
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/topora-v2.3.0/Topora-2.3.0-macOS.zip"
     },
     {
       "id": "traceform",
