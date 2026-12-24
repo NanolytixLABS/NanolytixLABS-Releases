@@ -118,6 +118,19 @@
       "channel": "stable",
       "requirements": "Windows 10/11 x64",
       "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/lumaview-v0.2.0/LumaView-0.2.0-Windows-x64.zip"
+    },
+    {
+      "id": "nanokingdom",
+      "file": "NanoKingdom-0.5.1-Windows-x64.zip",
+      "version": "0.5.1",
+      "entry": "NanoKingdom.exe",
+      "kind": "exe",
+      "bytes": 2270395,
+      "sha256": "6508f796c74deaca411916731941b498f49b4696d8f1cb5896dc602a4ba2a0b5",
+      "name": "NanoKingdom",
+      "channel": "stable",
+      "requirements": "Windows 10/11 x64",
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/nanokingdom-v0.5.1/NanoKingdom-0.5.1-Windows-x64.zip"
     }
   ]
 }
