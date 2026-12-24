@@ -57,15 +57,15 @@
     {
       "id": "topora",
       "name": "Topora",
-      "version": "2.2.1",
+      "version": "2.3.0",
       "channel": "rc",
-      "file": "Topora-2.2.1-Linux.tar.gz",
-      "sha256": "79057f00a3da4e03eeb544a2075f2b5eb62763d3a63c983c2c2c626628b5788d",
-      "bytes": 103342,
-      "entry": "Topora-2.2.1-Linux/topora",
+      "file": "Topora-2.3.0-Linux.tar.gz",
+      "sha256": "daf42aac40339c8368141188ac4dcf7bc850ce85666f56fddeb547b16c600d22",
+      "bytes": 185590,
+      "entry": "Topora-2.3.0-Linux/topora",
       "kind": "exe",
       "requirements": "Linux desktop, any architecture, current desktop browser. Python 3.9+ with Tk optional for native dialogs",
-      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.4.0/Topora-2.2.1-Linux.tar.gz"
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/topora-v2.3.0/Topora-2.3.0-Linux.tar.gz"
     },
     {
       "id": "traceform",
