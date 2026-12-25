@@ -83,15 +83,15 @@
     {
       "id": "nanokingdom",
       "name": "NanoKingdom",
-      "version": "0.7.1",
+      "version": "0.7.2",
       "channel": "stable",
-      "file": "NanoKingdom-0.7.1-macOS.zip",
-      "entry": "NanoKingdom-0.7.1-macOS/NanoKingdom.app",
+      "file": "NanoKingdom-0.7.2-macOS.zip",
+      "entry": "NanoKingdom-0.7.2-macOS/NanoKingdom.app",
       "kind": "mac",
-      "bytes": 4183395,
-      "sha256": "a2577f7bdf64e78c7598665203dc17c2e4977fec4afd3bc56a9e17691188c225",
+      "bytes": 4181564,
+      "sha256": "8f8bdcc88d4d42ca04ff1d1d77ebf4edfb09049c1d0489f01e8e8435782420b9",
       "requirements": "macOS 13+, Intel or Apple silicon",
-      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/nanokingdom-v0.7.1/NanoKingdom-0.7.1-macOS.zip"
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/nanokingdom-v0.7.2/NanoKingdom-0.7.2-macOS.zip"
     }
   ]
 }
