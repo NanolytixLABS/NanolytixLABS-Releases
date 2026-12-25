@@ -5,54 +5,54 @@
     {
       "id": "ellipsa",
       "name": "Ellipsa",
-      "version": "1.13.1",
+      "version": "1.13.2",
       "channel": "rc",
-      "file": "Ellipsa-1.13.1-Linux.tar.gz",
-      "sha256": "0fd74f75ba972d16f06581df4e98f791671a6ace2d15108d6390c72af3a3ba84",
-      "bytes": 742608,
-      "entry": "Ellipsa-1.13.1-Linux/ellipsa",
+      "file": "Ellipsa-1.13.2-Linux.tar.gz",
+      "sha256": "8519e3ac1ab87ee4ed3e93b269b2e69b2d48da685f031d46b0ecb9a14dade880",
+      "bytes": 739659,
+      "entry": "Ellipsa-1.13.2-Linux/ellipsa",
       "kind": "exe",
       "requirements": "Linux desktop, any architecture, current desktop browser",
-      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.4.0/Ellipsa-1.13.1-Linux.tar.gz"
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.5.1/Ellipsa-1.13.2-Linux.tar.gz"
     },
     {
       "id": "nanooptics-studio",
       "name": "NanoOptics Studio",
-      "version": "2.11.6",
+      "version": "2.11.7",
       "channel": "rc",
-      "file": "NanoOptics-Studio-2.11.6-Linux.tar.gz",
-      "sha256": "715cc16422b76ce6e222a467b978f823354c80ffa6d49590db21275dd2786081",
-      "bytes": 15029675,
-      "entry": "NanoOptics-Studio-2.11.6-Linux/nanooptics-studio",
+      "file": "NanoOptics-Studio-2.11.7-Linux.tar.gz",
+      "sha256": "25360a602aa71bcb7c4c80ee7bfa21be05d09d7b347fd5285beabafae42d0db3",
+      "bytes": 14748338,
+      "entry": "NanoOptics-Studio-2.11.7-Linux/nanooptics-studio",
       "kind": "exe",
       "requirements": "Linux desktop, any architecture, current desktop browser",
-      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.4.0/NanoOptics-Studio-2.11.6-Linux.tar.gz"
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.5.1/NanoOptics-Studio-2.11.7-Linux.tar.gz"
     },
     {
       "id": "orbitra-xps",
       "name": "Orbitra XPS",
-      "version": "1.10.1",
+      "version": "1.10.2",
       "channel": "rc",
-      "file": "Orbitra-XPS-1.10.1-Linux.tar.gz",
-      "sha256": "0befaaab1a3d42d78a0a50d18dc013418afe1fedd96a3ba3f32246daef208bb2",
-      "bytes": 325638,
-      "entry": "Orbitra-XPS-1.10.1-Linux/orbitra-xps",
+      "file": "Orbitra-XPS-1.10.2-Linux.tar.gz",
+      "sha256": "1c22251eb2bdb8a436124f632cb4a6d66b100b9155f10d5e242569c364efd211",
+      "bytes": 326096,
+      "entry": "Orbitra-XPS-1.10.2-Linux/orbitra-xps",
       "kind": "exe",
       "requirements": "Linux desktop, any architecture, current desktop browser",
-      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.4.0/Orbitra-XPS-1.10.1-Linux.tar.gz"
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.5.1/Orbitra-XPS-1.10.2-Linux.tar.gz"
     },
     {
       "id": "semetrica",
       "name": "SEMetrica",
-      "version": "0.5.1",
+      "version": "0.5.2",
       "channel": "rc",
-      "file": "SEMetrica-0.5.1-Linux.tar.gz",
-      "sha256": "bf0a9a8d4d9de93ec59c3262f464887a6947b799709847003f09c53b09c1298a",
-      "bytes": 107579,
-      "entry": "SEMetrica-0.5.1-Linux/semetrica",
+      "file": "SEMetrica-0.5.2-Linux.tar.gz",
+      "sha256": "818079b95f44a4fcc837f48b7c705f4b0966b28afd8079f122ebe3270d8ac4eb",
+      "bytes": 108258,
+      "entry": "SEMetrica-0.5.2-Linux/semetrica",
       "kind": "exe",
       "requirements": "Linux desktop, any architecture, current desktop browser",
-      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.4.0/SEMetrica-0.5.1-Linux.tar.gz"
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.5.1/SEMetrica-0.5.2-Linux.tar.gz"
     },
     {
       "id": "topora",
@@ -70,15 +70,41 @@
     {
       "id": "traceform",
       "name": "Traceform",
-      "version": "2.5.2",
+      "version": "2.5.3",
       "channel": "rc",
-      "file": "Traceform-2.5.2-Linux.tar.gz",
-      "sha256": "655600e9bb21f2596b12f636f87d05502004ac3871176d5f7faa4f4179ea861a",
-      "bytes": 312975,
-      "entry": "Traceform-2.5.2-Linux/traceform",
+      "file": "Traceform-2.5.3-Linux.tar.gz",
+      "sha256": "e4c5fb5bb87dec7e31f8c619c0b04e4ebd2cc0e7be83b7420887b9819fe71711",
+      "bytes": 310110,
+      "entry": "Traceform-2.5.3-Linux/traceform",
       "kind": "exe",
       "requirements": "Linux desktop, any architecture, current desktop browser",
-      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.4.0/Traceform-2.5.2-Linux.tar.gz"
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.5.1/Traceform-2.5.3-Linux.tar.gz"
+    },
+    {
+      "id": "nanoprofile-studio",
+      "name": "NanoProfile Studio",
+      "version": "2.2.2",
+      "channel": "rc",
+      "file": "NanoProfile-Studio-2.2.2-Linux.tar.gz",
+      "sha256": "06ce65cbabdd947963f813cbe07ee8342204418ac1d8757984aa354f0c16a68b",
+      "bytes": 66645,
+      "entry": "NanoProfile-Studio-2.2.2-Linux/nanoprofile-studio",
+      "kind": "exe",
+      "requirements": "Linux desktop, any architecture, current desktop browser",
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.5.1/NanoProfile-Studio-2.2.2-Linux.tar.gz"
+    },
+    {
+      "id": "nanooptics-colour",
+      "name": "NanoOptics Colour Studio",
+      "version": "1.1.3",
+      "channel": "rc",
+      "file": "NanoOptics-Colour-Studio-1.1.3-Linux.tar.gz",
+      "sha256": "26ca8a171d846929d913e18a4021c023a098674ae6c9e235732d88168d704f6e",
+      "bytes": 68629,
+      "entry": "NanoOptics-Colour-Studio-1.1.3-Linux/nanooptics-colour-studio",
+      "kind": "exe",
+      "requirements": "Linux desktop, any architecture, current desktop browser",
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.5.1/NanoOptics-Colour-Studio-1.1.3-Linux.tar.gz"
     }
   ]
 }

@@ -5,54 +5,54 @@
     {
       "id": "ellipsa",
       "name": "Ellipsa",
-      "version": "1.13.1",
+      "version": "1.13.2",
       "channel": "rc",
-      "file": "Ellipsa-1.13.1-macOS.zip",
-      "sha256": "8abdd09928e99d1d607baf3924243a10f9ede620d5184cbc460fdd5868a8a25d",
-      "bytes": 1582557,
-      "entry": "Ellipsa-1.13.1-macOS/Ellipsa.app",
+      "file": "Ellipsa-1.13.2-macOS.zip",
+      "sha256": "9e72556b62e9fcc1e2a0bdc7237a2e33fc3deb674e52b2cca3a515ff949ef2cf",
+      "bytes": 1577142,
+      "entry": "Ellipsa-1.13.2-macOS/Ellipsa.app",
       "kind": "mac",
       "requirements": "macOS 11+, Intel or Apple silicon, current desktop browser",
-      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.4.0/Ellipsa-1.13.1-macOS.zip"
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.5.1/Ellipsa-1.13.2-macOS.zip"
     },
     {
       "id": "nanooptics-studio",
       "name": "NanoOptics Studio",
-      "version": "2.11.6",
+      "version": "2.11.7",
       "channel": "rc",
-      "file": "NanoOptics-Studio-2.11.6-macOS.zip",
-      "sha256": "69aa37f1d60a4127a8d6b7178df79dabef6c67a4b8efcb367f37714cc92b4024",
-      "bytes": 15104975,
-      "entry": "NanoOptics-Studio-2.11.6-macOS/NanoOptics Studio.app",
+      "file": "NanoOptics-Studio-2.11.7-macOS.zip",
+      "sha256": "2a3084bd80654031d2dfb03416eaa69f375c28ac9b26eae4b0d3c34108b1758e",
+      "bytes": 14822884,
+      "entry": "NanoOptics-Studio-2.11.7-macOS/NanoOptics Studio.app",
       "kind": "mac",
       "requirements": "macOS 11+, Intel or Apple silicon, current desktop browser",
-      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.4.0/NanoOptics-Studio-2.11.6-macOS.zip"
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.5.1/NanoOptics-Studio-2.11.7-macOS.zip"
     },
     {
       "id": "orbitra-xps",
       "name": "Orbitra XPS",
-      "version": "1.10.1",
+      "version": "1.10.2",
       "channel": "rc",
-      "file": "Orbitra-XPS-1.10.1-macOS.zip",
-      "sha256": "d79c2e2fe6886a2031e9915584bc9d38993f7f0e4deaa56a383f999231bcf2e5",
-      "bytes": 705696,
-      "entry": "Orbitra-XPS-1.10.1-macOS/Orbitra XPS.app",
+      "file": "Orbitra-XPS-1.10.2-macOS.zip",
+      "sha256": "c07d5ae1114cb37e95fbf0756fc2fa8e7176f70d0ed6f906c577bf4a1f57f1f6",
+      "bytes": 701992,
+      "entry": "Orbitra-XPS-1.10.2-macOS/Orbitra XPS.app",
       "kind": "mac",
       "requirements": "macOS 11+, Intel or Apple silicon, current desktop browser",
-      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.4.0/Orbitra-XPS-1.10.1-macOS.zip"
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.5.1/Orbitra-XPS-1.10.2-macOS.zip"
     },
     {
       "id": "semetrica",
       "name": "SEMetrica",
-      "version": "0.5.1",
+      "version": "0.5.2",
       "channel": "rc",
-      "file": "SEMetrica-0.5.1-macOS.zip",
-      "sha256": "4015327f6eb27fbe273b4c0b144231ff4b7fc7946b736cc761dc76aa720dc492",
-      "bytes": 262433,
-      "entry": "SEMetrica-0.5.1-macOS/SEMetrica.app",
+      "file": "SEMetrica-0.5.2-macOS.zip",
+      "sha256": "e0cef56d8f2d06a5ea1bc73525a2198dd2fa7a941330ff375e383a1d8c249f67",
+      "bytes": 262562,
+      "entry": "SEMetrica-0.5.2-macOS/SEMetrica.app",
       "kind": "mac",
       "requirements": "macOS 11+, Intel or Apple silicon, current desktop browser",
-      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.4.0/SEMetrica-0.5.1-macOS.zip"
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.5.1/SEMetrica-0.5.2-macOS.zip"
     },
     {
       "id": "topora",
@@ -70,15 +70,15 @@
     {
       "id": "traceform",
       "name": "Traceform",
-      "version": "2.5.2",
+      "version": "2.5.3",
       "channel": "rc",
-      "file": "Traceform-2.5.2-macOS.zip",
-      "sha256": "6a1f1e1fd99adf2f4a328a17c0d6b0c65ea2630142a0be335a3552bc33a3c8f3",
-      "bytes": 667815,
-      "entry": "Traceform-2.5.2-macOS/Traceform.app",
+      "file": "Traceform-2.5.3-macOS.zip",
+      "sha256": "1b5bb0b59ac52c41ba4873e66704532a9f405d981613065470faba05a47ce6c2",
+      "bytes": 665106,
+      "entry": "Traceform-2.5.3-macOS/Traceform.app",
       "kind": "mac",
       "requirements": "macOS 11+, Intel or Apple silicon, current desktop browser",
-      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.4.0/Traceform-2.5.2-macOS.zip"
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.5.1/Traceform-2.5.3-macOS.zip"
     },
     {
       "id": "nanokingdom",
@@ -92,6 +92,32 @@
       "sha256": "8f8bdcc88d4d42ca04ff1d1d77ebf4edfb09049c1d0489f01e8e8435782420b9",
       "requirements": "macOS 13+, Intel or Apple silicon",
       "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/nanokingdom-v0.7.2/NanoKingdom-0.7.2-macOS.zip"
+    },
+    {
+      "id": "nanoprofile-studio",
+      "name": "NanoProfile Studio",
+      "version": "2.2.2",
+      "channel": "rc",
+      "file": "NanoProfile-Studio-2.2.2-macOS.zip",
+      "sha256": "17cd40e5fa419f2a559334412a53a4eaa7e34a706d8ee5817e7837cd1035ae30",
+      "bytes": 149504,
+      "entry": "NanoProfile-Studio-2.2.2-macOS/NanoProfile Studio.app",
+      "kind": "mac",
+      "requirements": "macOS 11+, Intel or Apple silicon, current desktop browser",
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.5.1/NanoProfile-Studio-2.2.2-macOS.zip"
+    },
+    {
+      "id": "nanooptics-colour",
+      "name": "NanoOptics Colour Studio",
+      "version": "1.1.3",
+      "channel": "rc",
+      "file": "NanoOptics-Colour-Studio-1.1.3-macOS.zip",
+      "sha256": "279488e58e7ce053f5a603cd93e9a67d119e5fdb99934a0bcd63c37c043d4f49",
+      "bytes": 169421,
+      "entry": "NanoOptics-Colour-Studio-1.1.3-macOS/NanoOptics Colour Studio.app",
+      "kind": "mac",
+      "requirements": "macOS 11+, Intel or Apple silicon, current desktop browser",
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.5.1/NanoOptics-Colour-Studio-1.1.3-macOS.zip"
     }
   ]
 }
