@@ -121,16 +121,16 @@
     },
     {
       "id": "nanokingdom",
-      "file": "NanoKingdom-0.7.2-Windows-x64.zip",
-      "version": "0.7.2",
+      "file": "NanoKingdom-0.8.0-Windows-x64.zip",
+      "version": "0.8.0",
       "entry": "NanoKingdom.exe",
       "kind": "exe",
-      "bytes": 2278837,
-      "sha256": "4a86b660b3a3513ec4b9fd243e939f9d1cab606e574a3cd635e96b608799693e",
+      "bytes": 2349933,
+      "sha256": "93740a4f2026c8b7842fcf0db0e3d1894f780acc856dd94505f5d6754d151730",
       "name": "NanoKingdom",
       "channel": "stable",
       "requirements": "Windows 10/11 x64",
-      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/nanokingdom-v0.7.2/NanoKingdom-0.7.2-Windows-x64.zip"
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/nanokingdom-v0.8.0/NanoKingdom-0.8.0-Windows-x64.zip"
     }
   ]
 }
