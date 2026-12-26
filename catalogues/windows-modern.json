@@ -131,6 +131,19 @@
       "channel": "stable",
       "requirements": "Windows 10/11 x64",
       "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/nanokingdom-v0.8.0/NanoKingdom-0.8.0-Windows-x64.zip"
+    },
+    {
+      "id": "geometra",
+      "name": "Geometra",
+      "version": "0.1.0",
+      "channel": "stable",
+      "file": "Geometra-0.1.0-Windows-x64.zip",
+      "sha256": "40eb58673b180d478ccdb27851c83168dd0bbe9a6c0e793ebb74746f730806b2",
+      "bytes": 359983,
+      "entry": "Geometra.exe",
+      "kind": "exe",
+      "requirements": "Windows 10/11 x64, .NET Framework 4.8 and Microsoft Edge WebView2 Runtime",
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/geometra-v0.1.0/Geometra-0.1.0-Windows-x64.zip"
     }
   ]
 }
