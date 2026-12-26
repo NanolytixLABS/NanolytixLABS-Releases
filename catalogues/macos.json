@@ -5,15 +5,15 @@
     {
       "id": "ellipsa",
       "name": "Ellipsa",
-      "version": "1.13.2",
+      "version": "1.14.0",
       "channel": "rc",
-      "file": "Ellipsa-1.13.2-macOS.zip",
-      "sha256": "9e72556b62e9fcc1e2a0bdc7237a2e33fc3deb674e52b2cca3a515ff949ef2cf",
-      "bytes": 1577142,
-      "entry": "Ellipsa-1.13.2-macOS/Ellipsa.app",
+      "file": "Ellipsa-1.14.0-macOS.zip",
+      "sha256": "287aab34899e7084dcf1a4e041cd919d4dd0a6b8a0212568e22ed298480b15d0",
+      "bytes": 1591236,
+      "entry": "Ellipsa-1.14.0-macOS/Ellipsa.app",
       "kind": "mac",
       "requirements": "macOS 11+, Intel or Apple silicon, current desktop browser",
-      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.5.1/Ellipsa-1.13.2-macOS.zip"
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/ellipsa-v1.14.0/Ellipsa-1.14.0-macOS.zip"
     },
     {
       "id": "nanooptics-studio",
