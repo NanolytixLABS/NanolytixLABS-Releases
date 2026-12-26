@@ -5,15 +5,15 @@
     {
       "id": "ellipsa",
       "name": "Ellipsa",
-      "version": "1.13.2",
+      "version": "1.14.0",
       "channel": "rc",
-      "file": "Ellipsa-1.13.2-Linux.tar.gz",
-      "sha256": "8519e3ac1ab87ee4ed3e93b269b2e69b2d48da685f031d46b0ecb9a14dade880",
-      "bytes": 739659,
-      "entry": "Ellipsa-1.13.2-Linux/ellipsa",
+      "file": "Ellipsa-1.14.0-Linux.tar.gz",
+      "sha256": "69c8a27021bfde60ffc086c0f8eacecbb6cd7ef800b9355af606fe04a6612972",
+      "bytes": 747033,
+      "entry": "Ellipsa-1.14.0-Linux/ellipsa",
       "kind": "exe",
       "requirements": "Linux desktop, any architecture, current desktop browser",
-      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/apps-v1.5.1/Ellipsa-1.13.2-Linux.tar.gz"
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/ellipsa-v1.14.0/Ellipsa-1.14.0-Linux.tar.gz"
     },
     {
       "id": "nanooptics-studio",
