@@ -135,15 +135,15 @@
     {
       "id": "geometra",
       "name": "Geometra",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "channel": "stable",
-      "file": "Geometra-0.3.0-Windows-x64.zip",
-      "sha256": "678459cdf3e69da136c6ae462fdc2646c97419925fda3c47912f9dc6ed53829a",
-      "bytes": 432880,
+      "file": "Geometra-0.3.1-Windows-x64.zip",
+      "sha256": "117b8d03130e3ead8bb80ec696a0a00c420f18251907f21b340efcca54c6d026",
+      "bytes": 439266,
       "entry": "Geometra.exe",
       "kind": "exe",
       "requirements": "Windows 10/11 x64, .NET Framework 4.8 and Microsoft Edge WebView2 Runtime",
-      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/geometra-v0.3.0/Geometra-0.3.0-Windows-x64.zip"
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/geometra-v0.3.1/Geometra-0.3.1-Windows-x64.zip"
     }
   ]
 }
