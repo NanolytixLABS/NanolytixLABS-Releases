@@ -108,16 +108,16 @@
     },
     {
       "id": "lumaview",
-      "file": "LumaView-0.2.0-Windows-x64.zip",
-      "version": "0.2.0",
+      "file": "LumaView-0.3.0-Windows-x64.zip",
+      "version": "0.3.0",
       "entry": "LumaView.exe",
       "kind": "exe",
-      "bytes": 492401,
-      "sha256": "bc0f1185e37ed3c2fa87218a69f82c70c40d4ff5fb94c1a421877c737c68c265",
+      "bytes": 516037,
+      "sha256": "b71912c632729706d73f22faf5328e03ad35cd81641f850fcf3f852e813f666e",
       "name": "LumaView",
       "channel": "stable",
       "requirements": "Windows 10/11 x64",
-      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/lumaview-v0.2.0/LumaView-0.2.0-Windows-x64.zip"
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/lumaview-v0.3.0/LumaView-0.3.0-Windows-x64.zip"
     },
     {
       "id": "nanokingdom",
