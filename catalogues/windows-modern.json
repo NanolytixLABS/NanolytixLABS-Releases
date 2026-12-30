@@ -43,16 +43,16 @@
     },
     {
       "id": "topora",
-      "file": "Topora-2.7.0-Windows-x64.zip",
-      "version": "2.7.0",
+      "file": "Topora-2.8.0-Windows-x64.zip",
+      "version": "2.8.0",
       "entry": "Topora.exe",
       "kind": "exe",
-      "bytes": 494202,
-      "sha256": "15b6de81e6bd5a097bde320e9fbe56c3c05ec059a300a855fc0bb8fd79a1dc6b",
+      "bytes": 497423,
+      "sha256": "4d88bf826f8c0b7b5214bb0aa62cb2d8b4baee607810ebfffef6b71e0560dbc8",
       "name": "Topora",
       "channel": "stable",
       "requirements": "Windows 10/11 x64, .NET Framework 4.8 and Microsoft Edge WebView2 Runtime",
-      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/topora-v2.7.0/Topora-2.7.0-Windows-x64.zip"
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/topora-v2.8.0/Topora-2.8.0-Windows-x64.zip"
     },
     {
       "id": "nanooptics-studio",
