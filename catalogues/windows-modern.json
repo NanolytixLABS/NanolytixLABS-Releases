@@ -4,16 +4,16 @@
   "apps": [
     {
       "id": "ellipsa",
-      "file": "Ellipsa-1.20.1-Windows-x64.zip",
-      "version": "1.20.1",
+      "file": "Ellipsa-1.22.0-Windows-x64.zip",
+      "version": "1.22.0",
       "entry": "Ellipsa.exe",
       "kind": "exe",
-      "bytes": 1091980,
-      "sha256": "3838c687e125b6d8f8f80eef28b611d158d7954f7db56cefd60391357bd02d37",
+      "bytes": 1125906,
+      "sha256": "230e73e874607faa4e1c40c026ca51ab77c164763543bc63d997dd53f40a0148",
       "name": "Ellipsa",
       "channel": "stable",
       "requirements": "Windows 10/11 x64, .NET Framework 4.8 and Microsoft Edge WebView2 Runtime",
-      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/ellipsa-v1.20.1/Ellipsa-1.20.1-Windows-x64.zip"
+      "url": "https://github.com/NanolytixLABS/NanolytixLABS-Releases/releases/download/ellipsa-v1.22.0/Ellipsa-1.22.0-Windows-x64.zip"
     },
     {
       "id": "orbitra-xps",
